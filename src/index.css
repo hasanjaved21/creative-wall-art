@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-yellow: #f7cb1a;
+    --color-lilac: #ca6ddd;
+    --color-plum: #45204c;
+    --color-main: #010101;
+  }
+
+  body {
+    background-color: #010101;
+    color: #f3f4f6;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #010101;
+}
+::-webkit-scrollbar-thumb {
+  background: #45204c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ca6ddd;
+}
+
+/* Custom gradient accents */
+.bg-brand-main {
+  background-color: #010101;
+}
+.bg-brand-plum {
+  background-color: #45204c;
+}
+.bg-brand-yellow {
+  background-color: #f7cb1a;
+}
+.bg-brand-lilac {
+  background-color: #ca6ddd;
+}
+
+.text-brand-yellow {
+  color: #f7cb1a;
+}
+.text-brand-lilac {
+  color: #ca6ddd;
+}
+.text-brand-plum {
+  color: #45204c;
+}
+
+.border-brand-yellow {
+  border-color: #f7cb1a;
+}
+.border-brand-lilac {
+  border-color: #ca6ddd;
+}
+.border-brand-plum {
+  border-color: #45204c;
+}
+
+.glow-yellow {
+  box-shadow: 0 0 25px rgba(247, 203, 26, 0.25);
+}
+
+.glow-lilac {
+  box-shadow: 0 0 25px rgba(202, 109, 221, 0.25);
+}
+
+.glow-plum {
+  box-shadow: 0 0 30px rgba(69, 32, 76, 0.5);
+}
+
+/* Subtle Paint Splash Pattern Effect */
+.paint-dots-bg {
+  background-image: radial-gradient(rgba(202, 109, 221, 0.12) 1px, transparent 1px),
+                    radial-gradient(rgba(247, 203, 26, 0.1) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}

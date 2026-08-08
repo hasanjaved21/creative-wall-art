@@ -1,0 +1,6 @@
+{
+  "name": "Creative Wall Art",
+  "description": "Custom wall mural painting & design studio transforming school walls, play spaces, and commercial environments into vibrant, educational, and inspiring masterpieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
